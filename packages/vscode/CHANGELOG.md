@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.39
+
+- Selecting every node and then pressing Enter or Tab leaves the file unchanged and asks to pick one node.
+
 ## 0.3.38
 
 - Store listings now share one source (`listing.json`): the title "Markdown Mindmap · Inkmap", core capabilities, and the same search keywords on every host.

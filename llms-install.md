@@ -22,4 +22,4 @@ Add the following entry under `"mcpServers"` in Cline's MCP settings JSON:
 ## Verification
 
 1. Ensure Node.js 20+ (`node -v`) and `npx` are available on the user's `PATH`.
-2. Once added to `cline_mcp_settings.json`, Cline automatically connects over `stdio` and exposes `inkmap_open_markdown` (plus live document sync tools) to open any local `.md` or `.markmap.md` file as a two-way interactive mind map and Mermaid diagram editor.
+2. Once added to `cline_mcp_settings.json`, Cline automatically connects over `stdio` and exposes `inkmap_open` (plus live document sync tools) to open any local `.md` or `.markmap.md` file as a two-way interactive mind map and Mermaid diagram editor.
