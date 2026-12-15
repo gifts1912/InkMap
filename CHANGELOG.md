@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.40
+
+- **Pro is now a subscription**: ¥3.9 / month through WeChat Pay in mainland China, $19.9 / year by card elsewhere, renewed automatically. First-time subscribers get a 7-day free trial: nothing is charged when you sign the contract or enter a card, the first payment is taken 7 days later, and cancelling during the trial costs nothing. Cancel any time; access lasts to the end of the paid period.
+- The trial that needed no account is gone: without Pro you can use the built-in demo map; opening and editing your own Markdown needs Pro.
+- The one-time purchase is no longer sold. Earlier one-time purchases remain valid forever. The Mac App Store edition stays a one-time Apple purchase.
+
 ## 0.3.39
 
 - Selecting every node and then pressing Enter or Tab leaves the file unchanged and asks to pick one node.

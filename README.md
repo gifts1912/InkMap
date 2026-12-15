@@ -13,7 +13,7 @@
   </p>
 
   <p>
-    <a href="#简体中文"><strong>简体中文</strong></a> · <a href="#english"><strong>English</strong></a> · <a href="https://www.zhiyuanv.com/inkmap.html"><strong>在线体验台</strong></a> · <a href="https://www.zhiyuanv.com/inkmap.html#desktop"><strong>独立桌面端</strong></a> · <a href="https://www.zhiyuanv.com/software.html#inkmap-pricing"><strong>Pro 终身版</strong></a>
+    <a href="#简体中文"><strong>简体中文</strong></a> · <a href="#english"><strong>English</strong></a> · <a href="https://www.zhiyuanv.com/inkmap.html"><strong>在线体验台</strong></a> · <a href="https://www.zhiyuanv.com/inkmap.html#desktop"><strong>独立桌面端</strong></a> · <a href="https://www.zhiyuanv.com/software.html#inkmap-pricing"><strong>Pro 会员</strong></a>
   </p>
 </div>
 
@@ -106,10 +106,12 @@ brew install --cask zhiyuanvision-lang/tap/inkmap
 
 ---
 
-## 🎁 7 天免登录免费试用 & Pro 终身买断
+## 🎁 Pro 会员：连续包月，新用户免费试用 7 天
 
-- **免费试用**：首次安装自动享有 **7 天全功能免费试用**（无需注册或登录，文档与图片资产 100% 保存在本机磁盘）。
-- **一次买断 · 多端通用**：一次性开通 **Inkmap Pro 终身版**（无任何按月/按年自动续费），验证同一邮箱即可在 **桌面客户端、Cursor、VS Code、Windsurf、Trae、DeepSeek Harness、Qoder、WorkBuddy、Claude Desktop、Claude Code、OpenAI Codex、Google Antigravity** 全平台自动同步解锁。详见 [官方网站说明](https://www.zhiyuanv.com/software.html#inkmap-pricing)。
+- **免费体验**：未开通 Pro 也能打开内置示例导图体验双向编辑；打开和编辑自己的 Markdown 需要 Pro（文档与图片资产 100% 保存在本机磁盘）。
+- **价格与试用**：中国大陆微信支付**连续包月 ¥3.9 / 月**，其他地区银行卡**连续包年 $19.9 / 年**，自动续费。首次订阅**免费试用 7 天**：签约（或填写银行卡）当天不扣费，7 天后才扣第一笔；试用期内取消不花钱。可随时取消，取消后用到已付费周期结束。
+- **一个订阅 · 多端通用**：开通 **Inkmap Pro** 后，验证同一邮箱即可在 **桌面客户端、Cursor、VS Code、Windsurf、Trae、DeepSeek Harness、Qoder、WorkBuddy、Claude Desktop、Claude Code、OpenAI Codex、Google Antigravity** 全平台自动同步解锁。详见 [官方网站说明](https://www.zhiyuanv.com/software.html#inkmap-pricing)。
+- 此前已买断的用户权益不变，永久有效。Mac App Store 版仍为 Apple 内购一次性购买。
 
 ---
 
