@@ -1,28 +1,25 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.zhiyuanvision-lang/inkmap-markdown-mindmap-markmap",
+  "name": "com.zhiyuanv/inkmap",
   "title": "Markdown Mindmap · Inkmap",
   "description": "Turn long, messy AI Markdown into a clear, editable mind map & visual Mermaid flowchart.",
-  "version": "0.3.40",
+  "version": "0.3.41",
   "websiteUrl": "https://zhiyuanv.com/inkmap.html",
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/zhiyuanvision-lang/InkMap/main/packages/vscode/images/icon.png",
-      "mimeType": "image/png",
-      "sizes": [
-        "128x128"
-      ]
+      "src": "https://www.zhiyuanv.com/assets/icons/inkmap.svg",
+      "mimeType": "image/svg+xml"
     }
   ],
   "repository": {
-    "url": "https://github.com/zhiyuanvision-lang/InkMap",
-    "source": "github"
+    "url": "https://gitlab.com/zhiyuanv/InkMap",
+    "source": "gitlab"
   },
   "packages": [
     {
       "registryType": "npm",
       "identifier": "inkmap-mcp",
-      "version": "0.3.40",
+      "version": "0.3.41",
       "transport": {
         "type": "stdio"
       },

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.41
+
+- **Domestic edition detection for any Chinese OS language**: system language detection now selects Domestic (¥3.9 / month, WeChat Pay) whenever Chinese appears anywhere in the OS preferred language list (macOS `AppleLanguages`, Windows `User Profile\Languages` / `LocaleName`, Linux `LANGUAGE`), even when not the primary language, with `navigator.languages` fallback in client scripts.
+- **NoteRecall cross-promotion**: replaced the paywall and account panel bundle link with NoteRecall (`https://www.zhiyuanv.com/noterecall.html`).
+
 ## 0.3.40
 
 - **Pro is now a subscription**: ¥3.9 / month through WeChat Pay in mainland China, $19.9 / year by card elsewhere, renewed automatically. First-time subscribers get a 7-day free trial: nothing is charged when you sign the contract or enter a card, the first payment is taken 7 days later, and cancelling during the trial costs nothing. Cancel any time; access lasts to the end of the paid period.
