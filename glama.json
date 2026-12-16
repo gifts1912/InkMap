@@ -1,6 +1,6 @@
 {
   "$schema": "https://glama.ai/mcp/schemas/server.json",
-  "maintainers": ["zhiyuanvision-lang"],
+  "maintainers": ["gifts1912"],
   "name": "inkmap-mcp",
   "description": "Two-way editable Markdown mind map (Markmap alternative), visual Mermaid flowchart & clipboard paste-image (.assets/) MCP App for Claude Desktop, Cursor, VS Code, Codex, and Antigravity."
 }

@@ -8,7 +8,7 @@
   "homepage": "https://zhiyuanv.com/inkmap.html",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/zhiyuanvision-lang/InkMap.git",
+    "url": "git+https://github.com/gifts1912/InkMap.git",
     "directory": "packages/harness"
   },
   "author": "Zhiyuan Vision <support@zhiyuanv.com>",
