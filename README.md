@@ -178,3 +178,13 @@ npm run sync:all   # Builds all platform bundles, verifies asset hash parity, an
 ## Privacy & License
 
 Inkmap processes your Markdown documents and `<doc>.assets/` images **100% locally on your machine** — document contents are never uploaded to any server. The software sends anonymous usage counts, and after a successful export it may show one recommendation of another Yunfan plugin (marked as a promotion; you can turn recommendations off), whose list it requests from `zhiyuanv.com`. See [LICENSE.md](packages/vscode/LICENSE.md).
+
+---
+
+## More Local-First Tools by Zhiyuan Vision
+
+- **[AI Notes, Memo & Second Brain · NoteRecall](https://www.zhiyuanv.com/en/noterecall.html?utm_source=github_crosspromo)** — Native macOS, Windows & Linux desktop app + local `stdio` MCP server. Keep plain-text Markdown notes in `~/NoteRecall` and your own LLM API keys strictly in `~/.noterecall` (zero cloud upload, GDPR / UK-GDPR / PIPEDA / PDPA friendly), with confirm-before-filing capture, per-item TODO progress, and character-verified date-cited Q&A (`brew install --cask gifts1912/tap/noterecall`).
+- **[ClaimDiff](https://www.zhiyuanv.com/en/claimdiff.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/ClaimDiff)) — Feature-grouped AI git diff verification & split-commit studio.
+- **[WarmPass](https://www.zhiyuanv.com/en/warmpass.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/WarmPass)) — Cross-agent (<1,500-token) live coding session handoff across Cursor, Claude Code, Codex & Antigravity.
+- **[WireDag](https://www.zhiyuanv.com/en/wiredag.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/WireDag)) — Polyglot layered experiment DAGs with content-addressable caching & data-leakage diagnostics.
+- **[KeepFix](https://www.zhiyuanv.com/en/keepfix.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/KeepFix)) — Guard historical bug fixes against regressions during AI refactoring.
