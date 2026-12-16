@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "inkmap-mcp@0.3.43",
+        "inkmap-mcp@0.3.44",
         "mcp"
       ]
     }

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.44
+
+- **Full-featured Welcome Demo preview**: trying export, presentation mode, dark theme, or any of the 9 layouts on the built-in Welcome Demo now works right away without consuming any of your 5 own-document free sessions (and opening the upgrade card while free uses remain shows your remaining balance instead of an exhausted banner).
+- **Paywall return-to-unlocked-document escape hatch**: when a 6th own `.md` file opens the Pro upgrade dialog, a new `← 返回上一份免费体验文档` / `← Back to unlocked file` action lets you step straight back to your active free documents or the built-in Welcome Demo.
+- **Sidecar, HiDPI & cross-platform polish**: fixed initial scroll positioning of the upgrade card in narrow Sidecar/MCP panes, auto-flushed pending debounced edits to their originating document before host-initiated file switches (eliminating false unsaved-changes warnings), added native Windows (`Microsoft YaHei UI` / `Cascadia Mono`) and Linux (`Noto Sans CJK SC`) font stacks across the canvas and split Markdown editor, kept top mind-map branches clear of wrapped two-row toolbars at 200% DPI / narrow widths, added a 2-click confirmation guard before signing out of an unbound WeChat Pay Pro device, upgraded link-button contrast to WCAG 2.1 AA in both light and dark themes, fixed mind-map viewport centering after resizing from narrow sidecar to desktop, and kept `Tab` keyboard navigation active across the toolbar when no node is selected.
+- **Clearer MCP file validation**: `inkmap_open` now reports explicit file-not-found errors for missing paths and rejects binary payloads renamed to `.md`.
+
 ## 0.3.43
 
 - **5 free full-featured sessions on your own Markdown files**: use Inkmap on 5 of your own `.md` / `.markmap.md` documents without signing in (full two-way sync, all 9 layouts, Mermaid diagrams, themes, presentation mode, and PNG/SVG export), with a clear remaining-uses indicator in the top-right toolbar (`免费体验剩余 4/5` / `Free 4/5 left`) while the built-in welcome demo stays unlimited.
