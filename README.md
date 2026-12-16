@@ -107,12 +107,12 @@ brew install --cask gifts1912/tap/inkmap
 
 ---
 
-## 🎁 Pro 会员：¥19.9 终身买断（中国大陆）/ 海外订阅享 7 天免费试用
+## 🎁 Pro 会员：¥19.9（中国大陆）/ $5.0（海外）终身买断 · 7 天无理由全额退款
 
 - **免费体验**：未开通 Pro 也能打开内置示例导图体验双向编辑；打开和编辑自己的 Markdown 需要 Pro（文档与图片资产 100% 保存在本机磁盘）。
-- **价格与试用**：中国大陆微信支付**终身买断 ¥19.9（7 天无理由退款）**，其他地区银行卡**连续包年 $19.9 / 年**，自动续费。首次订阅**免费试用 7 天**：签约（或填写银行卡）当天不扣费，7 天后才扣第一笔；试用期内取消不花钱。可随时取消，取消后用到已付费周期结束。
-- **一个订阅 · 多端通用**：开通 **Inkmap Pro** 后，验证同一邮箱即可在 **桌面客户端、Cursor、VS Code、Windsurf、Trae、DeepSeek Harness、Qoder、WorkBuddy、Claude Desktop、Claude Code、OpenAI Codex、Google Antigravity** 全平台自动同步解锁。详见 [官方网站说明](https://www.zhiyuanv.com/software.html#inkmap-pricing)。
-- 此前已买断的用户权益不变，永久有效。Mac App Store 版仍为 Apple 内购一次性购买。
+- **一次买断 · 终身有效**：中国大陆微信支付**终身买断 ¥19.9**，其他地区银行卡**终身买断 \$5.0**，无自动续费，购后 **7 天内支持无理由自助全额退款**。
+- **含三端桌面版 · 全平台一账通用**：开通 **Inkmap Pro** 后，验证同一邮箱即可在 **独立桌面客户端（macOS / Windows / Linux）、Cursor、VS Code、Windsurf、Trae、DeepSeek Harness、Qoder、WorkBuddy、Claude Desktop、Claude Code、OpenAI Codex、Google Antigravity** 全平台自动同步解锁。详见 [官方网站说明](https://www.zhiyuanv.com/inkmap.html)。
+- Mac App Store 版同样为 Apple 内购一次性买断（¥19.9 / \$5.0）。
 
 ---
 
@@ -178,13 +178,3 @@ npm run sync:all   # Builds all platform bundles, verifies asset hash parity, an
 ## Privacy & License
 
 Inkmap processes your Markdown documents and `<doc>.assets/` images **100% locally on your machine** — document contents are never uploaded to any server. The software sends anonymous usage counts, and after a successful export it may show one recommendation of another Yunfan plugin (marked as a promotion; you can turn recommendations off), whose list it requests from `zhiyuanv.com`. See [LICENSE.md](packages/vscode/LICENSE.md).
-
----
-
-## More Local-First Tools by Zhiyuan Vision
-
-- **[AI Notes, Memo & Second Brain · NoteRecall](https://www.zhiyuanv.com/en/noterecall.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/NoteRecall)) — Native macOS, Windows & Linux desktop app + local `stdio` MCP server. Keep plain-text Markdown notes in `~/NoteRecall` and your own LLM API keys strictly in `~/.noterecall` (zero cloud upload, GDPR / UK-GDPR / PIPEDA / PDPA friendly), with confirm-before-filing capture, per-item TODO progress, and character-verified date-cited Q&A (`brew install --cask gifts1912/tap/noterecall`).
-- **[Inkmap](https://www.zhiyuanv.com/en/inkmap.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/InkMap)) — Two-way editable Markdown mind map, logic chart & Mermaid visual canvas.
-- **[ClaimDiff](https://www.zhiyuanv.com/en/claimdiff.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/ClaimDiff)) — Feature-grouped AI git diff verification & split-commit studio.
-- **[WarmPass](https://www.zhiyuanv.com/en/warmpass.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/WarmPass)) — Cross-agent (<1,500-token) live coding session handoff across Cursor, Claude Code, Codex & Antigravity.
-

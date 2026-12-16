@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.43
+
+- **5 free full-featured sessions on your own Markdown files**: use Inkmap on 5 of your own `.md` / `.markmap.md` documents without signing in (full two-way sync, all 9 layouts, Mermaid diagrams, themes, presentation mode, and PNG/SVG export), with a clear remaining-uses indicator in the top-right toolbar (`免费体验剩余 4/5` / `Free 4/5 left`) while the built-in welcome demo stays unlimited.
+- **1-click WeChat Pay QR checkout & auto-account unlock**: clicking Buy Pro in mainland China now displays the ¥19.9 WeChat Pay QR code immediately without an upfront email verification wall, unlocks Pro automatically upon payment, and supports optional post-payment email linking or recovery by WeChat transaction ID (`42000…`).
+- **Global $5.0 overseas one-time lifetime buyout & 7-day self-service full refund**: Pro outside mainland China is now a $5.0 one-time lifetime purchase with no recurring subscription and a 7-day self-service full refund right inside the account panel (matching mainland China's ¥19.9 WeChat Pay lifetime license and updated Mac App Store pricing).
+- **3-OS Desktop App & Official Product Page in Pro panel**: the Pro upgrade and account panels now highlight standalone macOS, Windows, and Linux Desktop App coverage alongside all 10 AI & IDE clients, with a one-click link to the official product showcase at https://www.zhiyuanv.com/inkmap.html.
+- **Public repository & desktop auto-updater feed migrated to `gifts1912/InkMap`**: updated public repository manifests, desktop auto-update feed, and Homebrew Tap (`gifts1912/tap/inkmap`).
+
 ## 0.3.42
 
 - **Antigravity App vs. Antigravity IDE `+ Inkmap` routing**: `+ Inkmap` links in standalone Antigravity App (2.x) now open the mind map Sidecar pane directly via `sidecar://inkmap/inkmap/?file=…` (including `SafeContentFrame` query forwarding and `对话产物` / `Artifacts` retention for conversation artifacts), while Antigravity IDE continues using the `~/.inkmap/open.md` custom editor relay with a bilingual fallback guide.

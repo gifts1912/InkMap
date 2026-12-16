@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/inkmap",
   "title": "Markdown Mindmap · Inkmap",
   "description": "Markdown mindmap & Mermaid flowchart: turn AI Markdown (.md) into an editable mind map (Markmap).",
-  "version": "0.3.42",
+  "version": "0.3.43",
   "websiteUrl": "https://zhiyuanv.com/inkmap.html",
   "icons": [
     {
@@ -12,14 +12,14 @@
     }
   ],
   "repository": {
-    "url": "https://gitlab.com/zhiyuanv/InkMap",
-    "source": "gitlab"
+    "url": "https://github.com/gifts1912/InkMap",
+    "source": "github"
   },
   "packages": [
     {
       "registryType": "npm",
       "identifier": "inkmap-mcp",
-      "version": "0.3.42",
+      "version": "0.3.43",
       "transport": {
         "type": "stdio"
       },
