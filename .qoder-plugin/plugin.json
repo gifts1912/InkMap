@@ -1,8 +1,8 @@
 {
   "name": "inkmap",
   "displayName": "Markdown 思维导图 · Inkmap",
-  "version": "0.3.41",
-  "description": "把 AI 生成的冗长复杂 Markdown (.md) 秒变条理清晰的可编辑思维导图与可视化 Mermaid 流程图，支持剪贴板截图粘贴落盘 (.assets/) 并逐字节写回源文件。",
+  "version": "0.3.42",
+  "description": "Markdown思维导图与Mermaid流程图：把AI长篇Markdown转成双向可编辑脑图、逻辑结构图与大纲，画布原位改表格和流程图、剪贴板贴图存.assets/，9种布局本机运行。",
   "author": {
     "name": "Zhiyuan Vision",
     "email": "contact@zhiyuanv.com"
@@ -12,7 +12,7 @@
   "keywords": [
     "inkmap",
     "markdown",
-    "markmap",
+    "Markdown思维导图",
     "mindmap",
     "mind map",
     "mind-map",
@@ -20,16 +20,17 @@
     "flowchart",
     "diagram",
     "outline",
-    "xmind",
     "katex",
     "latex",
     "思维导图",
     "脑图",
+    "逻辑结构图",
     "流程图",
     "大纲",
     "架构图",
     "组织结构图",
     "鱼骨图",
+    "贴图",
     "双向同步"
   ],
   "skills": "./skills",

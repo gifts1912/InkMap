@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.42
+
+- **Antigravity App vs. Antigravity IDE `+ Inkmap` routing**: `+ Inkmap` links in standalone Antigravity App (2.x) now open the mind map Sidecar pane directly via `sidecar://inkmap/inkmap/?file=…` (including `SafeContentFrame` query forwarding and `对话产物` / `Artifacts` retention for conversation artifacts), while Antigravity IDE continues using the `~/.inkmap/open.md` custom editor relay with a bilingual fallback guide.
+- **Cross-platform outside-workspace plan & artifact opening**: fixed opening and switching back to plan and conversation artifacts outside the workspace (`~/.cursor/plans/*.md`, `~/.claude/plans/*.md`, `~/.gemini/antigravity/brain/<id>/*.md`) across Cursor 3.x Glass, Claude Desktop, Claude Code, and OpenAI Codex MCP panels, plus relative `.md` link resolution in DeepSeek Harness previews and symlinked local image asset loading.
+- **Mainland China lifetime buyout & self-service refund**: Pro in mainland China is now a ¥19.9 one-time lifetime purchase via WeChat Pay with a 7-day self-service full refund ($19.9 / year with a 7-day free trial elsewhere).
+
 ## 0.3.41
 
 - **Domestic edition detection for any Chinese OS language**: system language detection now selects Domestic (¥3.9 / month, WeChat Pay) whenever Chinese appears anywhere in the OS preferred language list (macOS `AppleLanguages`, Windows `User Profile\Languages` / `LocaleName`, Linux `LANGUAGE`), even when not the primary language, with `navigator.languages` fallback in client scripts.

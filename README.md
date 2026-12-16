@@ -10,10 +10,11 @@
     <a href="https://open-vsx.org/extension/inkmap/inkmap-vscode"><img src="https://img.shields.io/open-vsx/v/inkmap/inkmap-vscode?style=for-the-badge&label=Cursor%20%2F%20Open%20VSX&color=059669" alt="Open VSX" /></a>
     <a href="https://marketplace.visualstudio.com/items?itemName=inkmap.inkmap-vscode"><img src="https://img.shields.io/visual-studio-marketplace/v/inkmap.inkmap-vscode?style=for-the-badge&label=VS%20Code&color=0284c7" alt="VS Code Marketplace" /></a>
     <a href="https://www.npmjs.com/package/inkmap-mcp"><img src="https://img.shields.io/npm/v/inkmap-mcp?style=for-the-badge&label=npm%20MCP&color=cb3837" alt="npm inkmap-mcp" /></a>
+    <a href="https://glama.ai/mcp/servers/zhiyuanvision-lang/InkMap"><img src="https://glama.ai/mcp/servers/zhiyuanvision-lang/InkMap/badges/score.svg" alt="zhiyuanvision-lang/InkMap MCP server" /></a>
   </p>
 
   <p>
-    <a href="#简体中文"><strong>简体中文</strong></a> · <a href="#english"><strong>English</strong></a> · <a href="https://www.zhiyuanv.com/inkmap.html"><strong>在线体验台</strong></a> · <a href="https://www.zhiyuanv.com/inkmap.html#desktop"><strong>独立桌面端</strong></a> · <a href="https://www.zhiyuanv.com/software.html#inkmap-pricing"><strong>Pro 会员</strong></a>
+    <a href="#简体中文"><strong>简体中文</strong></a> · <a href="#english"><strong>English</strong></a> · <a href="https://www.zhiyuanv.com/inkmap.html"><strong>在线体验台</strong></a> · <a href="https://www.zhiyuanv.com/inkmap.html#desktop"><strong>独立桌面端</strong></a> · <a href="https://www.zhiyuanv.com/inkmap-vs-markmap.html"><strong>对比 Markmap</strong></a> · <a href="https://www.zhiyuanv.com/software.html#inkmap-pricing"><strong>Pro 会员</strong></a>
   </p>
 </div>
 
@@ -106,10 +107,10 @@ brew install --cask zhiyuanvision-lang/tap/inkmap
 
 ---
 
-## 🎁 Pro 会员：连续包月，新用户免费试用 7 天
+## 🎁 Pro 会员：¥19.9 终身买断（中国大陆）/ 海外订阅享 7 天免费试用
 
 - **免费体验**：未开通 Pro 也能打开内置示例导图体验双向编辑；打开和编辑自己的 Markdown 需要 Pro（文档与图片资产 100% 保存在本机磁盘）。
-- **价格与试用**：中国大陆微信支付**连续包月 ¥3.9 / 月**，其他地区银行卡**连续包年 $19.9 / 年**，自动续费。首次订阅**免费试用 7 天**：签约（或填写银行卡）当天不扣费，7 天后才扣第一笔；试用期内取消不花钱。可随时取消，取消后用到已付费周期结束。
+- **价格与试用**：中国大陆微信支付**终身买断 ¥19.9（7 天无理由退款）**，其他地区银行卡**连续包年 $19.9 / 年**，自动续费。首次订阅**免费试用 7 天**：签约（或填写银行卡）当天不扣费，7 天后才扣第一笔；试用期内取消不花钱。可随时取消，取消后用到已付费周期结束。
 - **一个订阅 · 多端通用**：开通 **Inkmap Pro** 后，验证同一邮箱即可在 **桌面客户端、Cursor、VS Code、Windsurf、Trae、DeepSeek Harness、Qoder、WorkBuddy、Claude Desktop、Claude Code、OpenAI Codex、Google Antigravity** 全平台自动同步解锁。详见 [官方网站说明](https://www.zhiyuanv.com/software.html#inkmap-pricing)。
 - 此前已买断的用户权益不变，永久有效。Mac App Store 版仍为 Apple 内购一次性购买。
 

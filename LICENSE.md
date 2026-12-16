@@ -16,7 +16,7 @@
 
 ### 3. Pro 会员（订阅）
 
-Pro 是自动续费的订阅：中国大陆通过微信支付连续包月，¥3.9 / 月；其他地区通过银行卡连续包年，$19.9 / 年。每期到期自动扣费并续期，可随时取消；取消后可用到已付费周期结束，不再扣费。订阅期间包含后续发布的更新及新增 Pro 功能。
+Pro 为中国大陆微信支付 ¥19.9 终身买断（一次付费永久有效，购后 7 天内支持无理由自助全额退款），其他地区银行卡连续包年 $19.9 / 年。每期到期自动扣费并续期，可随时取消；取消后可用到已付费周期结束，不再扣费。订阅期间包含后续发布的更新及新增 Pro 功能。
 
 权益与订阅者的云帆平台账号绑定。使用同一账号可在本人的设备上恢复权益。软件通过联网验证权益后解锁全部功能。
 
@@ -63,7 +63,7 @@ Without Pro you may use the built-in demo map at no cost; opening and editing yo
 
 ### 3. Pro membership (subscription)
 
-Pro is an auto-renewing subscription: ¥3.9 per month through WeChat Pay in mainland China, $19.9 per year by card elsewhere. It renews and is charged at the end of each period until you cancel. You can cancel at any time; access then lasts to the end of the period already paid for and nothing further is charged. Updates and new Pro features released while you subscribe are included.
+Pro is a ¥19.9 one-time lifetime purchase through WeChat Pay in mainland China (with a 7-day self-service full refund), or an auto-renewing $19.9 per year subscription by card elsewhere. It renews and is charged at the end of each period until you cancel. You can cancel at any time; access then lasts to the end of the period already paid for and nothing further is charged. Updates and new Pro features released while you subscribe are included.
 
 Pro access is linked to the subscriber's Yunfan account. Use that account to restore access on your own devices. The software verifies access online to unlock all features.
 
