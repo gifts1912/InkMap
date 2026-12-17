@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.47
+
+- **More tools**: the end of the account panel lists other tools from the makers of Inkmap. A click opens the tool's page.
+- **An occasional recommendation**: once you have viewed five maps, a small card marked "Promoted" may suggest another of our tools. One click closes it, and its menu turns off every recommendation for good. It never appears while you are editing or presenting, and Inkmap for Claude does not show any.
+- **Long words no longer widen the account panel**.
+
 ## 0.3.46
 
 - **Opens again in the newest DeepSeek Harness**: with DeepSeek Harness 0.3.0 and the 0.2.3 previews, clicking the welcome example or the Inkmap button next to a Markdown file did nothing. Maps open again, and older versions keep working.
