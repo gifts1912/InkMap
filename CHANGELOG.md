@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.45
+
+- **Edit flowcharts right on the picture**: click a step, a connection label or a group title in a Mermaid flowchart and type; labels with brackets or quotes and the `@{ label: "…" }` form are written back correctly, decisions are drawn as diamonds, and a change that cannot be drawn is reported instead of being dropped.
+- **Nothing typed is lost**: typing on a selected node keeps the first character and replaces its text, pausing in the split Markdown editor no longer drops what follows, and a file changed elsewhere while you type keeps both versions and tells you.
+- **Nodes stay where you put them**: a node added or dropped next to a chapter keeps its place when the file is opened again, numbered lists are renumbered after a move, and headings underlined with `===` or `---` are part of the map.
+- **Long and broken documents open readable**: a diagram with a mistake no longer leaves the map blank, long documents open folded at a readable size, and a reopened document returns to its zoom and position.
+- **VS Code on Linux without a system keyring**: the map no longer stays blank there.
+- **Exports**: the exported web page has branches that open and close, tall diagrams are exported whole, and PNG / SVG exports say when folded branches are left out.
+- **Pictures and narrow panes**: paste a screenshot while editing any node, and the toolbar wraps in a narrow sidebar so every button stays visible.
+
 ## 0.3.44
 
 - **Full-featured Welcome Demo preview**: trying export, presentation mode, dark theme, or any of the 9 layouts on the built-in Welcome Demo now works right away without consuming any of your 5 own-document free sessions (and opening the upgrade card while free uses remain shows your remaining balance instead of an exhausted banner).

@@ -30,7 +30,7 @@
 
 | 核心维度 | **Inkmap（墨图）** | 传统 Markmap 插件 | 传统脑图软件 (`.xmind`) |
 | :--- | :--- | :--- | :--- |
-| **底层存储与 Git 友好度** | **纯本地 `.md`，逐字节保留未改行，Git Diff 极干净** | 纯 `.md`（仅只读预览） | 私有压缩包，无法直接 Git Diff |
+| **底层存储与 Git 友好度** | **纯本地 `.md`，未改动的内容保持原样，Git Diff 干净** | 纯 `.md`（仅只读预览） | 私有压缩包，无法直接 Git Diff |
 | **画布双向拖拽与快捷键** | **`Tab` / `Enter` / 拖拽实时毫秒级写回源文件** | 不支持画布编辑 | 支持，但脱离 Markdown 生态 |
 | **剪贴板截图粘贴与拖拽插图** | **`⌘V` / `Ctrl+V` 自动存至 `<文档名>.assets/` 并写相对链接** | 不支持 | 图片封死在私有包内，外部不可复用 |
 | **Mermaid 流程图体验** | **节点内高清渲染 + 画布直接点击改节点/连线实时写回** | 不支持或仅静态渲染 | 需另开绘图软件导出静态图 |
@@ -76,8 +76,8 @@ brew install --cask gifts1912/tap/inkmap
 
 ![Inkmap 剪贴板截图一键粘贴与自动落盘演示](packages/vscode/images/demo-paste-zh.gif)
 
-### 2. 逐字节无损双向同步（Git Diff 极度干净）
-- **左改右动、右改左动**：画布上按 `Tab` 新增子节点、`Enter` 新增同级、鼠标拖拽重组层级，底层 `.md` 毫秒级实时写回；未修改的标题、列表符号、代码块与空行 **100% 逐字节原样保留**。
+### 2. 双向同步，只改你动过的地方（Git Diff 干净）
+- **左改右动、右改左动**：画布上按 `Tab` 新增子节点、`Enter` 新增同级、鼠标拖拽重组层级，底层 `.md` 毫秒级实时写回；未修改的标题、列表符号、代码块与空行**保持原样**（首次保存时，列表缩进会统一整理）。
 - **光标与节点双向定位 + AI 投喂**：在 Markdown 源码移动光标，右侧导图自动聚焦对应节点；点击导图节点，左侧源码即时滚动高亮对应行，还可一键将选中分支 **`添加到对话 (Add to Chat)`** 发送给 AI 协同改写。
 
 ### 3. 节点内嵌可视化 Mermaid 流程图、LaTeX 公式与表格
@@ -109,7 +109,7 @@ brew install --cask gifts1912/tap/inkmap
 
 ## 🎁 Pro 会员：¥19.9（中国大陆）/ $5.0（海外）终身买断 · 7 天无理由全额退款
 
-- **免费体验**：未开通 Pro 也能打开内置示例导图体验双向编辑；打开和编辑自己的 Markdown 需要 Pro（文档与图片资产 100% 保存在本机磁盘）。
+- **免费体验**：未开通 Pro 也能打开内置示例导图体验双向编辑，并可免登录**免费打开自己的 Markdown 5 次**（功能完整）；之后打开和编辑自己的文档需要 Pro（文档与图片资产 100% 保存在本机磁盘）。
 - **一次买断 · 终身有效**：中国大陆微信支付**终身买断 ¥19.9**，其他地区银行卡**终身买断 \$5.0**，无自动续费，购后 **7 天内支持无理由自助全额退款**。
 - **含三端桌面版 · 全平台一账通用**：开通 **Inkmap Pro** 后，验证同一邮箱即可在 **独立桌面客户端（macOS / Windows / Linux）、Cursor、VS Code、Windsurf、Trae、DeepSeek Harness、Qoder、WorkBuddy、Claude Desktop、Claude Code、OpenAI Codex、Google Antigravity** 全平台自动同步解锁。详见 [官方网站说明](https://www.zhiyuanv.com/inkmap.html)。
 - Mac App Store 版同样为 Apple 内购一次性买断（¥19.9 / \$5.0）。
@@ -124,7 +124,7 @@ brew install --cask gifts1912/tap/inkmap
 
 | Capability | **Inkmap** | Read-Only Markmap | Proprietary `.xmind` Tools |
 | :--- | :--- | :--- | :--- |
-| **Storage & Git Diff** | **Plain local `.md`, byte-preserving round-trip** | Plain `.md` (read-only) | Binary archive (unreadable in Git) |
+| **Storage & Git Diff** | **Plain local `.md`, untouched content stays as it was** | Plain `.md` (read-only) | Binary archive (unreadable in Git) |
 | **Canvas Editing** | **Two-way `Tab` / `Enter` / drag-and-drop sync** | No canvas editing | Yes, locked inside proprietary format |
 | **Clipboard Paste & Drop Images** | **`⌘V` / `Ctrl+V` saves to `<doc>.assets/` + links `.md`** | Not supported | Locked inside binary bundle |
 | **Mermaid Flowcharts** | **Inline rendering + direct visual click-to-edit nodes/edges** | Static or unsupported | Separate diagramming tool required |

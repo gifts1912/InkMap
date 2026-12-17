@@ -1,7 +1,7 @@
 # Markdown Mindmap · Inkmap
 
 **Drowning in 500-line Claude-generated `PLAN.md` specs, PRDs, and architecture docs?**  
-**Inkmap** structures long, complex AI Markdown (`.md`, `.markmap.md`) into clean, byte-preserving mind-map hierarchies and visual Mermaid flowcharts.
+**Inkmap** structures long, complex AI Markdown (`.md`, `.markmap.md`) into clean mind-map hierarchies, leaves the content you did not edit as it was, and draws visual Mermaid flowcharts.
 
 ## Key Capabilities
 
