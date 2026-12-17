@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.46
+
+- **Opens again in the newest DeepSeek Harness**: with DeepSeek Harness 0.3.0 and the 0.2.3 previews, clicking the welcome example or the Inkmap button next to a Markdown file did nothing. Maps open again, and older versions keep working.
+- **The built-in example works in full while free uses remain**: opening it in the browser or pasting a picture into it no longer asks for Pro, and neither takes a free use.
+- **Open in browser on Windows without Chrome**: the map opens in the default browser instead of an error box about a missing "chrome".
+
 ## 0.3.45
 
 - **Edit flowcharts right on the picture**: click a step, a connection label or a group title in a Mermaid flowchart and type; labels with brackets or quotes and the `@{ label: "…" }` form are written back correctly, decisions are drawn as diamonds, and a change that cannot be drawn is reported instead of being dropped.
