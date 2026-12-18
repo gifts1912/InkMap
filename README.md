@@ -10,7 +10,7 @@
     <a href="https://open-vsx.org/extension/inkmap/inkmap-vscode"><img src="https://img.shields.io/open-vsx/v/inkmap/inkmap-vscode?style=for-the-badge&label=Cursor%20%2F%20Open%20VSX&color=059669" alt="Open VSX" /></a>
     <a href="https://marketplace.visualstudio.com/items?itemName=inkmap.inkmap-vscode"><img src="https://img.shields.io/visual-studio-marketplace/v/inkmap.inkmap-vscode?style=for-the-badge&label=VS%20Code&color=0284c7" alt="VS Code Marketplace" /></a>
     <a href="https://www.npmjs.com/package/inkmap-mcp"><img src="https://img.shields.io/npm/v/inkmap-mcp?style=for-the-badge&label=npm%20MCP&color=cb3837" alt="npm inkmap-mcp" /></a>
-    <a href="https://glama.ai/mcp/servers/gifts1912/InkMap"><img src="https://glama.ai/mcp/servers/gifts1912/InkMap/badges/score.svg" alt="gifts1912/InkMap MCP server" /></a>
+    <a href="https://glama.ai/mcp/servers/gifts1912/InkMap"><img src="https://glama.ai/mcp/servers/gifts1912/InkMap/badges/score.svg" alt="gifts1912/markdown-mindmap-inkmap MCP server" /></a>
   </p>
 
   <p>
@@ -59,7 +59,7 @@ brew install --cask gifts1912/tap/inkmap
 | **Cursor / VS Code / Windsurf / VSCodium** | 扩展商店直接搜索 **`Inkmap`** 安装 | 打开任意 `.md` 文件，点击**首行顶部 `用 Inkmap 思维导图打开`** 或**编辑器右上角导图图标**即可左右并排联动 |
 | **独立桌面客户端（macOS / Win / Linux）** | 前往 **[官网下载安装包](https://www.zhiyuanv.com/inkmap.html#desktop)** | 无需打开代码编辑器，双击或拖入任意 `.md` 文件即可直接以全屏脑图与三栏工作台打开编辑 |
 | **DeepSeek Harness** | 插件页右上角 `+ 添加插件` 输入 **`dsh-inkmap`** | 预览任意 `.md` 文档时，点击右上角工具栏 **「Inkmap 思维导图」** 即可在右侧分栏交互编辑 |
-| **Claude / Codex / Antigravity** | 运行上方 `npx -y inkmap-mcp@latest install`（或 Claude Code 内执行 `/plugin install inkmap --marketplace gifts1912/InkMap`） | 直接在对话中对 AI 说：*“用 Inkmap 打开 `README.md`”*，面板自动弹出并随 AI 改稿实时刷新 |
+| **Claude / Codex / Antigravity** | 运行上方 `npx -y inkmap-mcp@latest install`（或 Claude Code 内执行 `/plugin install inkmap --marketplace gifts1912/markdown-mindmap-inkmap`） | 直接在对话中对 AI 说：*“用 Inkmap 打开 `README.md`”*，面板自动弹出并随 AI 改稿实时刷新 |
 | **Trae / Qoder / 浏览器三栏工作台** | 终端执行 `npx -y inkmap-mcp@latest 你的文档.md`（Trae 也可从 Release 下载 `inkmap.vsix` 安装） | 在浏览器展开「项目目录树 + Markdown 源码 + 交互导图」全屏三栏工作台 |
 
 > 💡 **免安装直接试手感？** 点击打开浏览器在线体验台 👉 **[zhiyuanv.com/inkmap.html](https://www.zhiyuanv.com/inkmap.html)**
@@ -183,7 +183,7 @@ Inkmap processes your Markdown documents and `<doc>.assets/` images **100% local
 
 ## More Local-First Tools by Zhiyuan Vision
 
-- **[AI Notes, Memo & Second Brain · NoteRecall](https://www.zhiyuanv.com/en/noterecall.html?utm_source=github_crosspromo)** — Native macOS, Windows & Linux desktop app + local `stdio` MCP server. Keep plain-text Markdown notes in `~/NoteRecall` and your own LLM API keys strictly in `~/.noterecall` (zero cloud upload, GDPR / UK-GDPR / PIPEDA / PDPA friendly), with confirm-before-filing capture, per-item TODO progress, and character-verified date-cited Q&A (`brew install --cask gifts1912/tap/noterecall`).
+- **[AI Notes & Agent Task Manager for Developers · NoteHandoff](https://www.zhiyuanv.com/en/notehandoff.html?utm_source=github_crosspromo)** — Native macOS, Windows & Linux desktop app + local `stdio` MCP server. Keep plain-text Markdown notes in `~/NoteHandoff` and your own LLM API keys strictly in `~/.noterecall` (zero cloud upload, GDPR / UK-GDPR / PIPEDA / PDPA friendly), with confirm-before-filing capture, per-item TODO progress, and character-verified date-cited Q&A (`brew install --cask gifts1912/tap/noterecall`).
 - **[ClaimDiff](https://www.zhiyuanv.com/en/claimdiff.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/ClaimDiff)) — Feature-grouped AI git diff verification & split-commit studio.
 - **[WarmPass](https://www.zhiyuanv.com/en/warmpass.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/WarmPass)) — Cross-agent (<1,500-token) live coding session handoff across Cursor, Claude Code, Codex & Antigravity.
 - **[WireDag](https://www.zhiyuanv.com/en/wiredag.html?utm_source=github_crosspromo)** ([GitHub](https://github.com/gifts1912/WireDag)) — Polyglot layered experiment DAGs with content-addressable caching & data-leakage diagnostics.

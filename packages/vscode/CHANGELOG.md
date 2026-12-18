@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.49
+
+- **Edit sequence and state diagrams on the canvas**: click a participant, a message, a note or an alt/loop condition in a Mermaid sequence diagram, or a state, a composite state's title or a transition label in a state diagram, and type the new text. It is written back to the Markdown file; IDs and arrows stay as they are. This works in the map and in the diagram viewer.
+- **New repository address**: Inkmap's public repository is now `gifts1912/markdown-mindmap-inkmap`. The old address redirects.
+
 ## 0.3.47
 
 - **More tools**: the end of the account panel lists other tools from the makers of Inkmap. A click opens the tool's page.

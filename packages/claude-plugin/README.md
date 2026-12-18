@@ -12,7 +12,7 @@
 ## Documentation & Guides
 
 - **Product Guide & Documentation**: [zhiyuanv.com/inkmap.html](https://zhiyuanv.com/inkmap.html)
-- **Repository & Releases**: [github.com/gifts1912/InkMap](https://github.com/gifts1912/InkMap)
+- **Repository & Releases**: [github.com/gifts1912/markdown-mindmap-inkmap](https://github.com/gifts1912/markdown-mindmap-inkmap)
 
 ## Privacy & Local Processing
 
