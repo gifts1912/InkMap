@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.50
+
+- **The whole map stays in view**: while the panel changes size, the map keeps fitting until you move it yourself.
+- **The buy button is always in sight**: the Pro window is shorter, and outside mainland China the card form opens inside it.
+- **"+ Inkmap" opens the file it names**: a link in Antigravity no longer opens another document.
+
 ## 0.3.49
 
 - **Edit sequence and state diagrams on the canvas**: click a participant, a message, a note or an alt/loop condition in a Mermaid sequence diagram, or a state, a composite state's title or a transition label in a state diagram, and type the new text. It is written back to the Markdown file; IDs and arrows stay as they are. This works in the map and in the diagram viewer.
